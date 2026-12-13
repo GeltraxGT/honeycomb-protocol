@@ -1,1 +1,118 @@
-<!doctype html><title>Honeycomb Protocol</title><p>RESEARCH TOY — demo coming in slice C.</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honeycomb Protocol — research toy demo</title>
+<meta name="description" content="Interactive visualisation of honeycomb cells, tree rekeying, and compromise containment in a toy group-encryption model.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading" role="status" aria-live="polite">
+  <div class="spinner" aria-hidden="true"></div>
+  <p>Loading honeycomb… building cells and the rekey tree.</p>
+</div>
+<noscript><p class="noscript">This demo needs JavaScript to simulate joins, leaves, and rekeys. No data leaves your browser.</p></noscript>
+
+<header>
+  <p class="banner" role="note">⚠ RESEARCH TOY — not MLS, not production cryptography. Do not use for real messages.</p>
+  <h1>Honeycomb Protocol</h1>
+  <p class="lede">Group encryption at scale, in miniature: members live in honeycomb
+  <strong>cells</strong>. When someone joins or leaves, only the keys on their
+  <strong>tree path</strong> to the root change. When a cell is compromised, the damage
+  stays inside that cell — watch the blast radius.</p>
+</header>
+
+<main id="app" hidden>
+  <section class="controls" aria-label="Simulation controls">
+    <fieldset>
+      <legend>Policy</legend>
+      <label><input type="radio" name="policy" value="honeycomb" checked> Honeycomb <span class="hint">tree / cell rekey, O(log n) path</span></label>
+      <label><input type="radio" name="policy" value="pairwise"> Pairwise <span class="hint">naive O(n) per change</span></label>
+      <label><input type="radio" name="policy" value="sender_key"> Sender key <span class="hint">O(n) redistribution on leave</span></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Scenario</legend>
+      <label for="scenario">Preset</label>
+      <select id="scenario">
+        <option value="small_group">Small group — eight members, two cells</option>
+        <option value="large_group" selected>Large group — twenty-four members, six cells</option>
+        <option value="high_churn">High churn — members come and go</option>
+        <option value="compromise">Compromise — one cell falls</option>
+        <option value="join_leave">Join / leave — secrecy both ways</option>
+      </select>
+      <div class="row">
+        <button id="play" type="button">▶ Play scenario</button>
+        <button id="reset" type="button">↺ Reset</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Do it yourself</legend>
+      <div class="row">
+        <button id="join" type="button">+ Member joins <kbd>J</kbd></button>
+        <button id="leave" type="button">− Member leaves <kbd>L</kbd></button>
+        <button id="compromise" type="button">⚠ Compromise a cell <kbd>C</kbd></button>
+        <button id="heal" type="button">✓ Heal / rekey <kbd>H</kbd></button>
+      </div>
+      <label class="check"><input type="checkbox" id="motion"> Reduce motion</label>
+      <p class="hint">Keyboard: Tab to a cell, arrow keys move between cells,
+      Enter compromises the focused cell. J / L / C / H work anywhere outside a text field.</p>
+    </fieldset>
+  </section>
+
+  <section class="stage" aria-label="Honeycomb visualisation">
+    <div class="tree" aria-label="Rekey tree path">
+      <h2>Rekey tree path</h2>
+      <ol id="tree-path">
+        <li data-node="leaf">● member leaf</li>
+        <li aria-hidden="true">→</li>
+        <li data-node="cell">⬢ cell key</li>
+        <li aria-hidden="true">→</li>
+        <li data-node="cluster">⬢ cluster key</li>
+        <li aria-hidden="true">→</li>
+        <li data-node="root">⬢ root / epoch key</li>
+      </ol>
+      <p id="path-note" class="hint">A join or leave pulses along this path — nothing else rekeys.</p>
+    </div>
+
+    <svg id="honeycomb" role="group" aria-label="Honeycomb cells. Each hexagon is a cell containing members."></svg>
+
+    <ul class="legend" aria-label="Legend — status is shown by symbol and text, not colour alone">
+      <li><span class="sw healthy" aria-hidden="true">✓</span> healthy cell</li>
+      <li><span class="sw rekeying" aria-hidden="true">↻</span> rekeying</li>
+      <li><span class="sw compromised" aria-hidden="true">⚠</span> compromised (hatched)</li>
+      <li><span class="sw contained" aria-hidden="true">▣</span> contained — neighbours safe</li>
+      <li>● member &nbsp; ✕ removed / exposed member</li>
+    </ul>
+  </section>
+
+  <section class="counters" aria-label="Counters">
+    <h2>What it cost, in words</h2>
+    <dl>
+      <div><dt>Members now</dt><dd id="c-members">—</dd></div>
+      <div><dt>Epoch</dt><dd id="c-epoch">—</dd></div>
+      <div><dt>Rekey messages (total)</dt><dd id="c-rekey">—</dd></div>
+      <div><dt>Last change cost</dt><dd id="c-last">—</dd></div>
+      <div><dt>Blast radius if one cell / member falls</dt><dd id="c-blast">—</dd></div>
+      <div><dt>Joiner can read the past?</dt><dd id="c-past">—</dd></div>
+      <div><dt>Removed member can read the future?</dt><dd id="c-future">—</dd></div>
+    </dl>
+    <p id="policy-note" class="note"></p>
+  </section>
+
+  <section class="log-wrap" aria-label="Event log">
+    <h2>Event log</h2>
+    <ol id="log" aria-live="polite" aria-relevant="additions"></ol>
+  </section>
+</main>
+
+<footer>
+  <p>Deterministic toy model, seeded in your browser. Zero external resources —
+  this page loads only its own HTML, CSS, and JavaScript. Honest losses included:
+  honeycomb pays cell-management complexity, and pairwise wins on tiny groups.</p>
+</footer>
+<script src="honeycomb.js"></script>
+</body>
+</html>
