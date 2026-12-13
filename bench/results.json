@@ -1,0 +1,2666 @@
+{
+  "note": "RESEARCH TOY -- MLS-inspired simulation. Not MLS, not production cryptography. Metrics are modelled costs and exposure; see SPEC.md and THREAT_MODEL.md.",
+  "policies": [
+    "honeycomb",
+    "pairwise",
+    "sender_key"
+  ],
+  "research_toy": true,
+  "results": [
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.444444,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.857143
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 6496,
+        "churn_rekey_messages": 66,
+        "compromise_blast_radius": 0.377778,
+        "compromise_blast_radius_worst": 0.555556,
+        "compromise_member_blast_radius": 0.444444,
+        "compromise_message_exposure": 0.857143,
+        "epochs": 16,
+        "joiner_past_access": 0.0,
+        "joins": 10,
+        "leaves": 5,
+        "members_at_compromise_snapshot": 10,
+        "members_final": 13,
+        "members_initial": 8,
+        "membership_changes": 15,
+        "message_bytes": 33470,
+        "message_ciphertexts": 183,
+        "messages_encrypted": 65,
+        "plaintext_bytes": 10122,
+        "policy": "honeycomb",
+        "rekey_bytes": 8960,
+        "rekey_messages": 90,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 1,
+        "setup_bytes": 2464,
+        "setup_messages": 24
+      },
+      "policy": "honeycomb",
+      "scenario": "small_group",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.4,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.088235
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 8304,
+        "churn_rekey_messages": 89,
+        "compromise_blast_radius": 0.466667,
+        "compromise_blast_radius_worst": 0.6,
+        "compromise_member_blast_radius": 0.4,
+        "compromise_message_exposure": 0.088235,
+        "epochs": 26,
+        "joiner_past_access": 0.0,
+        "joins": 12,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 6,
+        "members_final": 7,
+        "members_initial": 8,
+        "membership_changes": 25,
+        "message_bytes": 28325,
+        "message_ciphertexts": 161,
+        "messages_encrypted": 55,
+        "plaintext_bytes": 8185,
+        "policy": "honeycomb",
+        "rekey_bytes": 10768,
+        "rekey_messages": 113,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 2,
+        "setup_bytes": 2464,
+        "setup_messages": 24
+      },
+      "policy": "honeycomb",
+      "scenario": "small_group",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.454545,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.941176
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 12816,
+        "churn_rekey_messages": 133,
+        "compromise_blast_radius": 0.484848,
+        "compromise_blast_radius_worst": 0.636364,
+        "compromise_member_blast_radius": 0.454545,
+        "compromise_message_exposure": 0.941176,
+        "epochs": 30,
+        "joiner_past_access": 0.0,
+        "joins": 17,
+        "leaves": 12,
+        "members_at_compromise_snapshot": 12,
+        "members_final": 13,
+        "members_initial": 8,
+        "membership_changes": 29,
+        "message_bytes": 26334,
+        "message_ciphertexts": 149,
+        "messages_encrypted": 51,
+        "plaintext_bytes": 7552,
+        "policy": "honeycomb",
+        "rekey_bytes": 15280,
+        "rekey_messages": 157,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 3,
+        "setup_bytes": 2464,
+        "setup_messages": 24
+      },
+      "policy": "honeycomb",
+      "scenario": "small_group",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 0.857143
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 7280,
+        "churn_rekey_messages": 91,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.857143,
+        "epochs": 16,
+        "joiner_past_access": 0.0,
+        "joins": 10,
+        "leaves": 5,
+        "members_at_compromise_snapshot": 10,
+        "members_final": 13,
+        "members_initial": 8,
+        "membership_changes": 15,
+        "message_bytes": 102233,
+        "message_ciphertexts": 564,
+        "messages_encrypted": 65,
+        "plaintext_bytes": 10122,
+        "policy": "pairwise",
+        "rekey_bytes": 9520,
+        "rekey_messages": 119,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 1,
+        "setup_bytes": 2240,
+        "setup_messages": 28
+      },
+      "policy": "pairwise",
+      "scenario": "small_group",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 0.088235
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 5920,
+        "churn_rekey_messages": 74,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.088235,
+        "epochs": 26,
+        "joiner_past_access": 0.0,
+        "joins": 12,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 6,
+        "members_final": 7,
+        "members_initial": 8,
+        "membership_changes": 25,
+        "message_bytes": 57463,
+        "message_ciphertexts": 326,
+        "messages_encrypted": 55,
+        "plaintext_bytes": 8185,
+        "policy": "pairwise",
+        "rekey_bytes": 8160,
+        "rekey_messages": 102,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 2,
+        "setup_bytes": 2240,
+        "setup_messages": 28
+      },
+      "policy": "pairwise",
+      "scenario": "small_group",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 0.941176
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 16000,
+        "churn_rekey_messages": 200,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.941176,
+        "epochs": 30,
+        "joiner_past_access": 0.0,
+        "joins": 17,
+        "leaves": 12,
+        "members_at_compromise_snapshot": 12,
+        "members_final": 13,
+        "members_initial": 8,
+        "membership_changes": 29,
+        "message_bytes": 107370,
+        "message_ciphertexts": 612,
+        "messages_encrypted": 51,
+        "plaintext_bytes": 7552,
+        "policy": "pairwise",
+        "rekey_bytes": 18240,
+        "rekey_messages": 228,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 3,
+        "setup_bytes": 2240,
+        "setup_messages": 28
+      },
+      "policy": "pairwise",
+      "scenario": "small_group",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 1.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 39040,
+        "churn_rekey_messages": 488,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 16,
+        "joiner_past_access": 1.0,
+        "joins": 10,
+        "leaves": 5,
+        "members_at_compromise_snapshot": 10,
+        "members_final": 13,
+        "members_initial": 8,
+        "membership_changes": 15,
+        "message_bytes": 11942,
+        "message_ciphertexts": 65,
+        "messages_encrypted": 65,
+        "plaintext_bytes": 10122,
+        "policy": "sender_key",
+        "rekey_bytes": 43520,
+        "rekey_messages": 544,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 1,
+        "setup_bytes": 4480,
+        "setup_messages": 56
+      },
+      "policy": "sender_key",
+      "scenario": "small_group",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 1.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.176471
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 46400,
+        "churn_rekey_messages": 580,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.176471,
+        "epochs": 26,
+        "joiner_past_access": 1.0,
+        "joins": 12,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 6,
+        "members_final": 7,
+        "members_initial": 8,
+        "membership_changes": 25,
+        "message_bytes": 9725,
+        "message_ciphertexts": 55,
+        "messages_encrypted": 55,
+        "plaintext_bytes": 8185,
+        "policy": "sender_key",
+        "rekey_bytes": 50880,
+        "rekey_messages": 636,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 2,
+        "setup_bytes": 4480,
+        "setup_messages": 56
+      },
+      "policy": "sender_key",
+      "scenario": "small_group",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 1.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 170560,
+        "churn_rekey_messages": 2132,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 30,
+        "joiner_past_access": 1.0,
+        "joins": 17,
+        "leaves": 12,
+        "members_at_compromise_snapshot": 12,
+        "members_final": 13,
+        "members_initial": 8,
+        "membership_changes": 29,
+        "message_bytes": 8980,
+        "message_ciphertexts": 51,
+        "messages_encrypted": 51,
+        "plaintext_bytes": 7552,
+        "policy": "sender_key",
+        "rekey_bytes": 175040,
+        "rekey_messages": 2188,
+        "removed_future_access": 0.0,
+        "scenario": "small_group",
+        "seed": 3,
+        "setup_bytes": 4480,
+        "setup_messages": 56
+      },
+      "policy": "sender_key",
+      "scenario": "small_group",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.027237,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 26320,
+        "churn_rekey_messages": 271,
+        "compromise_blast_radius": 0.04253,
+        "compromise_blast_radius_worst": 0.151751,
+        "compromise_member_blast_radius": 0.027237,
+        "compromise_message_exposure": 1.0,
+        "epochs": 31,
+        "joiner_past_access": 0.0,
+        "joins": 17,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 258,
+        "members_final": 260,
+        "members_initial": 256,
+        "membership_changes": 30,
+        "message_bytes": 1477794,
+        "message_ciphertexts": 8448,
+        "messages_encrypted": 130,
+        "plaintext_bytes": 19100,
+        "policy": "honeycomb",
+        "rekey_bytes": 247536,
+        "rekey_messages": 2319,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 1,
+        "setup_bytes": 221216,
+        "setup_messages": 2048
+      },
+      "policy": "honeycomb",
+      "scenario": "large_group",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.027237,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 29664,
+        "churn_rekey_messages": 306,
+        "compromise_blast_radius": 0.042319,
+        "compromise_blast_radius_worst": 0.151751,
+        "compromise_member_blast_radius": 0.027237,
+        "compromise_message_exposure": 1.0,
+        "epochs": 33,
+        "joiner_past_access": 0.0,
+        "joins": 18,
+        "leaves": 14,
+        "members_at_compromise_snapshot": 258,
+        "members_final": 260,
+        "members_initial": 256,
+        "membership_changes": 32,
+        "message_bytes": 1531855,
+        "message_ciphertexts": 8320,
+        "messages_encrypted": 128,
+        "plaintext_bytes": 19983,
+        "policy": "honeycomb",
+        "rekey_bytes": 250880,
+        "rekey_messages": 2354,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 2,
+        "setup_bytes": 221216,
+        "setup_messages": 2048
+      },
+      "policy": "honeycomb",
+      "scenario": "large_group",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.024096,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 15152,
+        "churn_rekey_messages": 167,
+        "compromise_blast_radius": 0.043181,
+        "compromise_blast_radius_worst": 0.15261,
+        "compromise_member_blast_radius": 0.024096,
+        "compromise_message_exposure": 1.0,
+        "epochs": 21,
+        "joiner_past_access": 0.0,
+        "joins": 7,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 250,
+        "members_final": 250,
+        "members_initial": 256,
+        "membership_changes": 20,
+        "message_bytes": 1553895,
+        "message_ciphertexts": 8820,
+        "messages_encrypted": 140,
+        "plaintext_bytes": 20745,
+        "policy": "honeycomb",
+        "rekey_bytes": 236368,
+        "rekey_messages": 2215,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 3,
+        "setup_bytes": 221216,
+        "setup_messages": 2048
+      },
+      "policy": "honeycomb",
+      "scenario": "large_group",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 348400,
+        "churn_rekey_messages": 4355,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 31,
+        "joiner_past_access": 0.0,
+        "joins": 17,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 258,
+        "members_final": 260,
+        "members_initial": 256,
+        "membership_changes": 30,
+        "message_bytes": 5834560,
+        "message_ciphertexts": 33376,
+        "messages_encrypted": 130,
+        "plaintext_bytes": 19100,
+        "policy": "pairwise",
+        "rekey_bytes": 2959600,
+        "rekey_messages": 36995,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 1,
+        "setup_bytes": 2611200,
+        "setup_messages": 32640
+      },
+      "policy": "pairwise",
+      "scenario": "large_group",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 371120,
+        "churn_rekey_messages": 4639,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 33,
+        "joiner_past_access": 0.0,
+        "joins": 18,
+        "leaves": 14,
+        "members_at_compromise_snapshot": 258,
+        "members_final": 260,
+        "members_initial": 256,
+        "membership_changes": 32,
+        "message_bytes": 6060533,
+        "message_ciphertexts": 32914,
+        "messages_encrypted": 128,
+        "plaintext_bytes": 19983,
+        "policy": "pairwise",
+        "rekey_bytes": 2982320,
+        "rekey_messages": 37279,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 2,
+        "setup_bytes": 2611200,
+        "setup_messages": 32640
+      },
+      "policy": "pairwise",
+      "scenario": "large_group",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 139520,
+        "churn_rekey_messages": 1744,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 21,
+        "joiner_past_access": 0.0,
+        "joins": 7,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 250,
+        "members_final": 250,
+        "members_initial": 256,
+        "membership_changes": 20,
+        "message_bytes": 6149484,
+        "message_ciphertexts": 34916,
+        "messages_encrypted": 140,
+        "plaintext_bytes": 20745,
+        "policy": "pairwise",
+        "rekey_bytes": 2750720,
+        "rekey_messages": 34384,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 3,
+        "setup_bytes": 2611200,
+        "setup_messages": 32640
+      },
+      "policy": "pairwise",
+      "scenario": "large_group",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 1.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 68471200,
+        "churn_rekey_messages": 855890,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 31,
+        "joiner_past_access": 1.0,
+        "joins": 17,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 258,
+        "members_final": 260,
+        "members_initial": 256,
+        "membership_changes": 30,
+        "message_bytes": 22740,
+        "message_ciphertexts": 130,
+        "messages_encrypted": 130,
+        "plaintext_bytes": 19100,
+        "policy": "sender_key",
+        "rekey_bytes": 73693600,
+        "rekey_messages": 921170,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 1,
+        "setup_bytes": 5222400,
+        "setup_messages": 65280
+      },
+      "policy": "sender_key",
+      "scenario": "large_group",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 74882720,
+        "churn_rekey_messages": 936034,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 33,
+        "joiner_past_access": 0.0,
+        "joins": 18,
+        "leaves": 14,
+        "members_at_compromise_snapshot": 258,
+        "members_final": 260,
+        "members_initial": 256,
+        "membership_changes": 32,
+        "message_bytes": 23567,
+        "message_ciphertexts": 128,
+        "messages_encrypted": 128,
+        "plaintext_bytes": 19983,
+        "policy": "sender_key",
+        "rekey_bytes": 80105120,
+        "rekey_messages": 1001314,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 2,
+        "setup_bytes": 5222400,
+        "setup_messages": 65280
+      },
+      "policy": "sender_key",
+      "scenario": "large_group",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 0.090909
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 65384320,
+        "churn_rekey_messages": 817304,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 21,
+        "joiner_past_access": 0.090909,
+        "joins": 7,
+        "leaves": 13,
+        "members_at_compromise_snapshot": 250,
+        "members_final": 250,
+        "members_initial": 256,
+        "membership_changes": 20,
+        "message_bytes": 24665,
+        "message_ciphertexts": 140,
+        "messages_encrypted": 140,
+        "plaintext_bytes": 20745,
+        "policy": "sender_key",
+        "rekey_bytes": 70606720,
+        "rekey_messages": 882584,
+        "removed_future_access": 0.0,
+        "scenario": "large_group",
+        "seed": 3,
+        "setup_bytes": 5222400,
+        "setup_messages": 65280
+      },
+      "policy": "sender_key",
+      "scenario": "large_group",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.078947,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.011765
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 159424,
+        "churn_rekey_messages": 1700,
+        "compromise_blast_radius": 0.153846,
+        "compromise_blast_radius_worst": 0.315789,
+        "compromise_member_blast_radius": 0.078947,
+        "compromise_message_exposure": 0.011765,
+        "epochs": 270,
+        "joiner_past_access": 0.0,
+        "joins": 125,
+        "leaves": 144,
+        "members_at_compromise_snapshot": 39,
+        "members_final": 29,
+        "members_initial": 48,
+        "membership_changes": 269,
+        "message_bytes": 309667,
+        "message_ciphertexts": 1701,
+        "messages_encrypted": 131,
+        "plaintext_bytes": 20199,
+        "policy": "honeycomb",
+        "rekey_bytes": 188384,
+        "rekey_messages": 1972,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 1,
+        "setup_bytes": 28960,
+        "setup_messages": 272
+      },
+      "policy": "honeycomb",
+      "scenario": "high_churn",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.128205,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.121622
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 174400,
+        "churn_rekey_messages": 1846,
+        "compromise_blast_radius": 0.15,
+        "compromise_blast_radius_worst": 0.282051,
+        "compromise_member_blast_radius": 0.128205,
+        "compromise_message_exposure": 0.121622,
+        "epochs": 287,
+        "joiner_past_access": 0.0,
+        "joins": 140,
+        "leaves": 146,
+        "members_at_compromise_snapshot": 40,
+        "members_final": 42,
+        "members_initial": 48,
+        "membership_changes": 286,
+        "message_bytes": 262743,
+        "message_ciphertexts": 1482,
+        "messages_encrypted": 114,
+        "plaintext_bytes": 17019,
+        "policy": "honeycomb",
+        "rekey_bytes": 203360,
+        "rekey_messages": 2118,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 2,
+        "setup_bytes": 28960,
+        "setup_messages": 272
+      },
+      "policy": "honeycomb",
+      "scenario": "high_churn",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.102941,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.835821
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 203264,
+        "churn_rekey_messages": 2128,
+        "compromise_blast_radius": 0.110827,
+        "compromise_blast_radius_worst": 0.220588,
+        "compromise_member_blast_radius": 0.102941,
+        "compromise_message_exposure": 0.835821,
+        "epochs": 305,
+        "joiner_past_access": 0.0,
+        "joins": 160,
+        "leaves": 144,
+        "members_at_compromise_snapshot": 69,
+        "members_final": 64,
+        "members_initial": 48,
+        "membership_changes": 304,
+        "message_bytes": 247836,
+        "message_ciphertexts": 1490,
+        "messages_encrypted": 96,
+        "plaintext_bytes": 13394,
+        "policy": "honeycomb",
+        "rekey_bytes": 232224,
+        "rekey_messages": 2400,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 3,
+        "setup_bytes": 28960,
+        "setup_messages": 272
+      },
+      "policy": "honeycomb",
+      "scenario": "high_churn",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 0.011765
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 409200,
+        "churn_rekey_messages": 5115,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.011765,
+        "epochs": 270,
+        "joiner_past_access": 0.0,
+        "joins": 125,
+        "leaves": 144,
+        "members_at_compromise_snapshot": 39,
+        "members_final": 29,
+        "members_initial": 48,
+        "membership_changes": 269,
+        "message_bytes": 950098,
+        "message_ciphertexts": 5228,
+        "messages_encrypted": 131,
+        "plaintext_bytes": 20199,
+        "policy": "pairwise",
+        "rekey_bytes": 499440,
+        "rekey_messages": 6243,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 1,
+        "setup_bytes": 90240,
+        "setup_messages": 1128
+      },
+      "policy": "pairwise",
+      "scenario": "high_churn",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 0.121622
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 448320,
+        "churn_rekey_messages": 5604,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.121622,
+        "epochs": 287,
+        "joiner_past_access": 0.0,
+        "joins": 140,
+        "leaves": 146,
+        "members_at_compromise_snapshot": 40,
+        "members_final": 42,
+        "members_initial": 48,
+        "membership_changes": 286,
+        "message_bytes": 803971,
+        "message_ciphertexts": 4538,
+        "messages_encrypted": 114,
+        "plaintext_bytes": 17019,
+        "policy": "pairwise",
+        "rekey_bytes": 538560,
+        "rekey_messages": 6732,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 2,
+        "setup_bytes": 90240,
+        "setup_messages": 1128
+      },
+      "policy": "pairwise",
+      "scenario": "high_churn",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 0.835821
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 774880,
+        "churn_rekey_messages": 9686,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.835821,
+        "epochs": 305,
+        "joiner_past_access": 0.0,
+        "joins": 160,
+        "leaves": 144,
+        "members_at_compromise_snapshot": 69,
+        "members_final": 64,
+        "members_initial": 48,
+        "membership_changes": 304,
+        "message_bytes": 948954,
+        "message_ciphertexts": 5698,
+        "messages_encrypted": 96,
+        "plaintext_bytes": 13394,
+        "policy": "pairwise",
+        "rekey_bytes": 865120,
+        "rekey_messages": 10814,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 3,
+        "setup_bytes": 90240,
+        "setup_messages": 1128
+      },
+      "policy": "pairwise",
+      "scenario": "high_churn",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 1.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.011765
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 19785760,
+        "churn_rekey_messages": 247322,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.011765,
+        "epochs": 270,
+        "joiner_past_access": 1.0,
+        "joins": 125,
+        "leaves": 144,
+        "members_at_compromise_snapshot": 39,
+        "members_final": 29,
+        "members_initial": 48,
+        "membership_changes": 269,
+        "message_bytes": 23867,
+        "message_ciphertexts": 131,
+        "messages_encrypted": 131,
+        "plaintext_bytes": 20199,
+        "policy": "sender_key",
+        "rekey_bytes": 19966240,
+        "rekey_messages": 249578,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 1,
+        "setup_bytes": 180480,
+        "setup_messages": 2256
+      },
+      "policy": "sender_key",
+      "scenario": "high_churn",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.121622
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 19744640,
+        "churn_rekey_messages": 246808,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.121622,
+        "epochs": 287,
+        "joiner_past_access": 0.0,
+        "joins": 140,
+        "leaves": 146,
+        "members_at_compromise_snapshot": 40,
+        "members_final": 42,
+        "members_initial": 48,
+        "membership_changes": 286,
+        "message_bytes": 20211,
+        "message_ciphertexts": 114,
+        "messages_encrypted": 114,
+        "plaintext_bytes": 17019,
+        "policy": "sender_key",
+        "rekey_bytes": 19925120,
+        "rekey_messages": 249064,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 2,
+        "setup_bytes": 180480,
+        "setup_messages": 2256
+      },
+      "policy": "sender_key",
+      "scenario": "high_churn",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.850746
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 44706400,
+        "churn_rekey_messages": 558830,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.850746,
+        "epochs": 305,
+        "joiner_past_access": 0.0,
+        "joins": 160,
+        "leaves": 144,
+        "members_at_compromise_snapshot": 69,
+        "members_final": 64,
+        "members_initial": 48,
+        "membership_changes": 304,
+        "message_bytes": 16082,
+        "message_ciphertexts": 96,
+        "messages_encrypted": 96,
+        "plaintext_bytes": 13394,
+        "policy": "sender_key",
+        "rekey_bytes": 44886880,
+        "rekey_messages": 561086,
+        "removed_future_access": 0.0,
+        "scenario": "high_churn",
+        "seed": 3,
+        "setup_bytes": 180480,
+        "setup_messages": 2256
+      },
+      "policy": "sender_key",
+      "scenario": "high_churn",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.101449,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 25376,
+        "churn_rekey_messages": 264,
+        "compromise_blast_radius": 0.113458,
+        "compromise_blast_radius_worst": 0.217391,
+        "compromise_member_blast_radius": 0.101449,
+        "compromise_message_exposure": 1.0,
+        "epochs": 36,
+        "joiner_past_access": 0.0,
+        "joins": 19,
+        "leaves": 16,
+        "members_at_compromise_snapshot": 70,
+        "members_final": 67,
+        "members_initial": 64,
+        "membership_changes": 35,
+        "message_bytes": 318298,
+        "message_ciphertexts": 1779,
+        "messages_encrypted": 105,
+        "plaintext_bytes": 15866,
+        "policy": "honeycomb",
+        "rekey_bytes": 66368,
+        "rekey_messages": 648,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 1,
+        "setup_bytes": 40992,
+        "setup_messages": 384
+      },
+      "policy": "honeycomb",
+      "scenario": "compromise",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.254237,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 22304,
+        "churn_rekey_messages": 238,
+        "compromise_blast_radius": 0.118079,
+        "compromise_blast_radius_worst": 0.254237,
+        "compromise_member_blast_radius": 0.254237,
+        "compromise_message_exposure": 1.0,
+        "epochs": 36,
+        "joiner_past_access": 0.0,
+        "joins": 16,
+        "leaves": 19,
+        "members_at_compromise_snapshot": 60,
+        "members_final": 61,
+        "members_initial": 64,
+        "membership_changes": 35,
+        "message_bytes": 322804,
+        "message_ciphertexts": 1777,
+        "messages_encrypted": 105,
+        "plaintext_bytes": 16142,
+        "policy": "honeycomb",
+        "rekey_bytes": 63296,
+        "rekey_messages": 622,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 2,
+        "setup_bytes": 40992,
+        "setup_messages": 384
+      },
+      "policy": "honeycomb",
+      "scenario": "compromise",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.089286,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 21488,
+        "churn_rekey_messages": 237,
+        "compromise_blast_radius": 0.119048,
+        "compromise_blast_radius_worst": 0.267857,
+        "compromise_member_blast_radius": 0.089286,
+        "compromise_message_exposure": 1.0,
+        "epochs": 38,
+        "joiner_past_access": 0.0,
+        "joins": 13,
+        "leaves": 24,
+        "members_at_compromise_snapshot": 57,
+        "members_final": 53,
+        "members_initial": 64,
+        "membership_changes": 37,
+        "message_bytes": 299208,
+        "message_ciphertexts": 1733,
+        "messages_encrypted": 103,
+        "plaintext_bytes": 14838,
+        "policy": "honeycomb",
+        "rekey_bytes": 62480,
+        "rekey_messages": 621,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 3,
+        "setup_bytes": 40992,
+        "setup_messages": 384
+      },
+      "policy": "honeycomb",
+      "scenario": "compromise",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 102960,
+        "churn_rekey_messages": 1287,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 36,
+        "joiner_past_access": 0.0,
+        "joins": 19,
+        "leaves": 16,
+        "members_at_compromise_snapshot": 70,
+        "members_final": 67,
+        "members_initial": 64,
+        "membership_changes": 35,
+        "message_bytes": 1268189,
+        "message_ciphertexts": 7087,
+        "messages_encrypted": 105,
+        "plaintext_bytes": 15866,
+        "policy": "pairwise",
+        "rekey_bytes": 264240,
+        "rekey_messages": 3303,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 1,
+        "setup_bytes": 161280,
+        "setup_messages": 2016
+      },
+      "policy": "pairwise",
+      "scenario": "compromise",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 79120,
+        "churn_rekey_messages": 989,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 36,
+        "joiner_past_access": 0.0,
+        "joins": 16,
+        "leaves": 19,
+        "members_at_compromise_snapshot": 60,
+        "members_final": 61,
+        "members_initial": 64,
+        "membership_changes": 35,
+        "message_bytes": 1154160,
+        "message_ciphertexts": 6379,
+        "messages_encrypted": 105,
+        "plaintext_bytes": 16142,
+        "policy": "pairwise",
+        "rekey_bytes": 240400,
+        "rekey_messages": 3005,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 2,
+        "setup_bytes": 161280,
+        "setup_messages": 2016
+      },
+      "policy": "pairwise",
+      "scenario": "compromise",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 60960,
+        "churn_rekey_messages": 762,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 38,
+        "joiner_past_access": 0.0,
+        "joins": 13,
+        "leaves": 24,
+        "members_at_compromise_snapshot": 57,
+        "members_final": 53,
+        "members_initial": 64,
+        "membership_changes": 37,
+        "message_bytes": 1005904,
+        "message_ciphertexts": 5867,
+        "messages_encrypted": 103,
+        "plaintext_bytes": 14838,
+        "policy": "pairwise",
+        "rekey_bytes": 222240,
+        "rekey_messages": 2778,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 3,
+        "setup_bytes": 161280,
+        "setup_messages": 2016
+      },
+      "policy": "pairwise",
+      "scenario": "compromise",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 1.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 6084000,
+        "churn_rekey_messages": 76050,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 36,
+        "joiner_past_access": 1.0,
+        "joins": 19,
+        "leaves": 16,
+        "members_at_compromise_snapshot": 70,
+        "members_final": 67,
+        "members_initial": 64,
+        "membership_changes": 35,
+        "message_bytes": 18806,
+        "message_ciphertexts": 105,
+        "messages_encrypted": 105,
+        "plaintext_bytes": 15866,
+        "policy": "sender_key",
+        "rekey_bytes": 6406560,
+        "rekey_messages": 80082,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 1,
+        "setup_bytes": 322560,
+        "setup_messages": 4032
+      },
+      "policy": "sender_key",
+      "scenario": "compromise",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 1.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 5891840,
+        "churn_rekey_messages": 73648,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 36,
+        "joiner_past_access": 1.0,
+        "joins": 16,
+        "leaves": 19,
+        "members_at_compromise_snapshot": 60,
+        "members_final": 61,
+        "members_initial": 64,
+        "membership_changes": 35,
+        "message_bytes": 19082,
+        "message_ciphertexts": 105,
+        "messages_encrypted": 105,
+        "plaintext_bytes": 16142,
+        "policy": "sender_key",
+        "rekey_bytes": 6214400,
+        "rekey_messages": 77680,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 2,
+        "setup_bytes": 322560,
+        "setup_messages": 4032
+      },
+      "policy": "sender_key",
+      "scenario": "compromise",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 6563680,
+        "churn_rekey_messages": 82046,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 38,
+        "joiner_past_access": 0.0,
+        "joins": 13,
+        "leaves": 24,
+        "members_at_compromise_snapshot": 57,
+        "members_final": 53,
+        "members_initial": 64,
+        "membership_changes": 37,
+        "message_bytes": 17722,
+        "message_ciphertexts": 103,
+        "messages_encrypted": 103,
+        "plaintext_bytes": 14838,
+        "policy": "sender_key",
+        "rekey_bytes": 6886240,
+        "rekey_messages": 86078,
+        "removed_future_access": 0.0,
+        "scenario": "compromise",
+        "seed": 3,
+        "setup_bytes": 322560,
+        "setup_messages": 4032
+      },
+      "policy": "sender_key",
+      "scenario": "compromise",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.294118,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.933333
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 31440,
+        "churn_rekey_messages": 337,
+        "compromise_blast_radius": 0.313725,
+        "compromise_blast_radius_worst": 0.411765,
+        "compromise_member_blast_radius": 0.294118,
+        "compromise_message_exposure": 0.933333,
+        "epochs": 66,
+        "joiner_past_access": 0.0,
+        "joins": 29,
+        "leaves": 36,
+        "members_at_compromise_snapshot": 18,
+        "members_final": 9,
+        "members_initial": 16,
+        "membership_changes": 65,
+        "message_bytes": 48679,
+        "message_ciphertexts": 273,
+        "messages_encrypted": 55,
+        "plaintext_bytes": 8311,
+        "policy": "honeycomb",
+        "rekey_bytes": 38128,
+        "rekey_messages": 401,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 1,
+        "setup_bytes": 6688,
+        "setup_messages": 64
+      },
+      "policy": "honeycomb",
+      "scenario": "join_leave",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.346154,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 41040,
+        "churn_rekey_messages": 425,
+        "compromise_blast_radius": 0.239316,
+        "compromise_blast_radius_worst": 0.346154,
+        "compromise_member_blast_radius": 0.346154,
+        "compromise_message_exposure": 1.0,
+        "epochs": 79,
+        "joiner_past_access": 0.0,
+        "joins": 45,
+        "leaves": 33,
+        "members_at_compromise_snapshot": 27,
+        "members_final": 28,
+        "members_initial": 16,
+        "membership_changes": 78,
+        "message_bytes": 45234,
+        "message_ciphertexts": 256,
+        "messages_encrypted": 42,
+        "plaintext_bytes": 6340,
+        "policy": "honeycomb",
+        "rekey_bytes": 47728,
+        "rekey_messages": 489,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 2,
+        "setup_bytes": 6688,
+        "setup_messages": 64
+      },
+      "policy": "honeycomb",
+      "scenario": "join_leave",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 0.333333,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.777778
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 39648,
+        "churn_rekey_messages": 408,
+        "compromise_blast_radius": 0.223656,
+        "compromise_blast_radius_worst": 0.333333,
+        "compromise_member_blast_radius": 0.333333,
+        "compromise_message_exposure": 0.777778,
+        "epochs": 76,
+        "joiner_past_access": 0.0,
+        "joins": 45,
+        "leaves": 30,
+        "members_at_compromise_snapshot": 31,
+        "members_final": 31,
+        "members_initial": 16,
+        "membership_changes": 75,
+        "message_bytes": 46762,
+        "message_ciphertexts": 285,
+        "messages_encrypted": 45,
+        "plaintext_bytes": 6140,
+        "policy": "honeycomb",
+        "rekey_bytes": 46336,
+        "rekey_messages": 472,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 3,
+        "setup_bytes": 6688,
+        "setup_messages": 64
+      },
+      "policy": "honeycomb",
+      "scenario": "join_leave",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 0.933333
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 39840,
+        "churn_rekey_messages": 498,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.933333,
+        "epochs": 66,
+        "joiner_past_access": 0.0,
+        "joins": 29,
+        "leaves": 36,
+        "members_at_compromise_snapshot": 18,
+        "members_final": 9,
+        "members_initial": 16,
+        "membership_changes": 65,
+        "message_bytes": 147262,
+        "message_ciphertexts": 825,
+        "messages_encrypted": 55,
+        "plaintext_bytes": 8311,
+        "policy": "pairwise",
+        "rekey_bytes": 49440,
+        "rekey_messages": 618,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 1,
+        "setup_bytes": 9600,
+        "setup_messages": 120
+      },
+      "policy": "pairwise",
+      "scenario": "join_leave",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 83120,
+        "churn_rekey_messages": 1039,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 79,
+        "joiner_past_access": 0.0,
+        "joins": 45,
+        "leaves": 33,
+        "members_at_compromise_snapshot": 27,
+        "members_final": 28,
+        "members_initial": 16,
+        "membership_changes": 78,
+        "message_bytes": 167796,
+        "message_ciphertexts": 957,
+        "messages_encrypted": 42,
+        "plaintext_bytes": 6340,
+        "policy": "pairwise",
+        "rekey_bytes": 92720,
+        "rekey_messages": 1159,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 2,
+        "setup_bytes": 9600,
+        "setup_messages": 120
+      },
+      "policy": "pairwise",
+      "scenario": "join_leave",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": false,
+            "can_read_group_messages": true,
+            "message_exposure": 0.777778
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 82720,
+        "churn_rekey_messages": 1034,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.777778,
+        "epochs": 76,
+        "joiner_past_access": 0.0,
+        "joins": 45,
+        "leaves": 30,
+        "members_at_compromise_snapshot": 31,
+        "members_final": 31,
+        "members_initial": 16,
+        "membership_changes": 75,
+        "message_bytes": 176287,
+        "message_ciphertexts": 1088,
+        "messages_encrypted": 45,
+        "plaintext_bytes": 6140,
+        "policy": "pairwise",
+        "rekey_bytes": 92320,
+        "rekey_messages": 1154,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 3,
+        "setup_bytes": 9600,
+        "setup_messages": 120
+      },
+      "policy": "pairwise",
+      "scenario": "join_leave",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": true,
+            "past_access": 1.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.966667
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 822560,
+        "churn_rekey_messages": 10282,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.966667,
+        "epochs": 66,
+        "joiner_past_access": 1.0,
+        "joins": 29,
+        "leaves": 36,
+        "members_at_compromise_snapshot": 18,
+        "members_final": 9,
+        "members_initial": 16,
+        "membership_changes": 65,
+        "message_bytes": 9851,
+        "message_ciphertexts": 55,
+        "messages_encrypted": 55,
+        "plaintext_bytes": 8311,
+        "policy": "sender_key",
+        "rekey_bytes": 841760,
+        "rekey_messages": 10522,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 1,
+        "setup_bytes": 19200,
+        "setup_messages": 240
+      },
+      "policy": "sender_key",
+      "scenario": "join_leave",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 1.0
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 1652960,
+        "churn_rekey_messages": 20662,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 1.0,
+        "epochs": 79,
+        "joiner_past_access": 0.0,
+        "joins": 45,
+        "leaves": 33,
+        "members_at_compromise_snapshot": 27,
+        "members_final": 28,
+        "members_initial": 16,
+        "membership_changes": 78,
+        "message_bytes": 7516,
+        "message_ciphertexts": 42,
+        "messages_encrypted": 42,
+        "plaintext_bytes": 6340,
+        "policy": "sender_key",
+        "rekey_bytes": 1672160,
+        "rekey_messages": 20902,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 2,
+        "setup_bytes": 19200,
+        "setup_messages": 240
+      },
+      "policy": "sender_key",
+      "scenario": "join_leave",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "attacks": {
+          "joiner": {
+            "can_read_past": false,
+            "past_access": 0.0
+          },
+          "malicious_member": {
+            "blast_radius": 1.0,
+            "can_impersonate_others": true,
+            "can_read_group_messages": true,
+            "message_exposure": 0.851852
+          },
+          "removed_member": {
+            "can_read_future": false,
+            "future_access": 0.0
+          }
+        },
+        "churn_rekey_bytes": 1473280,
+        "churn_rekey_messages": 18416,
+        "compromise_blast_radius": 1.0,
+        "compromise_blast_radius_worst": 1.0,
+        "compromise_member_blast_radius": 1.0,
+        "compromise_message_exposure": 0.851852,
+        "epochs": 76,
+        "joiner_past_access": 0.0,
+        "joins": 45,
+        "leaves": 30,
+        "members_at_compromise_snapshot": 31,
+        "members_final": 31,
+        "members_initial": 16,
+        "membership_changes": 75,
+        "message_bytes": 7400,
+        "message_ciphertexts": 45,
+        "messages_encrypted": 45,
+        "plaintext_bytes": 6140,
+        "policy": "sender_key",
+        "rekey_bytes": 1492480,
+        "rekey_messages": 18656,
+        "removed_future_access": 0.0,
+        "scenario": "join_leave",
+        "seed": 3,
+        "setup_bytes": 19200,
+        "setup_messages": 240
+      },
+      "policy": "sender_key",
+      "scenario": "join_leave",
+      "seed": 3
+    }
+  ],
+  "scenarios": [
+    "small_group",
+    "large_group",
+    "high_churn",
+    "compromise",
+    "join_leave"
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "summary": [
+    {
+      "mean_churn_rekey_bytes": 9205.333333333334,
+      "mean_churn_rekey_messages": 96.0,
+      "mean_compromise_blast_radius": 0.44309766666666667,
+      "mean_compromise_blast_radius_worst": 0.5973066666666668,
+      "mean_compromise_member_blast_radius": 0.4329963333333333,
+      "mean_compromise_message_exposure": 0.6288513333333333,
+      "mean_epochs": 24.0,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 13.0,
+      "mean_leaves": 10.0,
+      "mean_members_at_compromise_snapshot": 9.333333333333334,
+      "mean_members_final": 11.0,
+      "mean_members_initial": 8.0,
+      "mean_membership_changes": 23.0,
+      "mean_message_bytes": 29376.333333333332,
+      "mean_message_ciphertexts": 164.33333333333334,
+      "mean_messages_encrypted": 57.0,
+      "mean_plaintext_bytes": 8619.666666666666,
+      "mean_rekey_bytes": 11669.333333333334,
+      "mean_rekey_messages": 120.0,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 2464.0,
+      "mean_setup_messages": 24.0,
+      "policy": "honeycomb",
+      "runs": 3,
+      "scenario": "small_group"
+    },
+    {
+      "mean_churn_rekey_bytes": 9733.333333333334,
+      "mean_churn_rekey_messages": 121.66666666666667,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 0.6288513333333333,
+      "mean_epochs": 24.0,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 13.0,
+      "mean_leaves": 10.0,
+      "mean_members_at_compromise_snapshot": 9.333333333333334,
+      "mean_members_final": 11.0,
+      "mean_members_initial": 8.0,
+      "mean_membership_changes": 23.0,
+      "mean_message_bytes": 89022.0,
+      "mean_message_ciphertexts": 500.6666666666667,
+      "mean_messages_encrypted": 57.0,
+      "mean_plaintext_bytes": 8619.666666666666,
+      "mean_rekey_bytes": 11973.333333333334,
+      "mean_rekey_messages": 149.66666666666666,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 2240.0,
+      "mean_setup_messages": 28.0,
+      "policy": "pairwise",
+      "runs": 3,
+      "scenario": "small_group"
+    },
+    {
+      "mean_churn_rekey_bytes": 85333.33333333333,
+      "mean_churn_rekey_messages": 1066.6666666666667,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 0.7254903333333332,
+      "mean_epochs": 24.0,
+      "mean_joiner_past_access": 1.0,
+      "mean_joins": 13.0,
+      "mean_leaves": 10.0,
+      "mean_members_at_compromise_snapshot": 9.333333333333334,
+      "mean_members_final": 11.0,
+      "mean_members_initial": 8.0,
+      "mean_membership_changes": 23.0,
+      "mean_message_bytes": 10215.666666666666,
+      "mean_message_ciphertexts": 57.0,
+      "mean_messages_encrypted": 57.0,
+      "mean_plaintext_bytes": 8619.666666666666,
+      "mean_rekey_bytes": 89813.33333333333,
+      "mean_rekey_messages": 1122.6666666666667,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 4480.0,
+      "mean_setup_messages": 56.0,
+      "policy": "sender_key",
+      "runs": 3,
+      "scenario": "small_group"
+    },
+    {
+      "mean_churn_rekey_bytes": 23712.0,
+      "mean_churn_rekey_messages": 248.0,
+      "mean_compromise_blast_radius": 0.04267666666666667,
+      "mean_compromise_blast_radius_worst": 0.15203733333333333,
+      "mean_compromise_member_blast_radius": 0.02619,
+      "mean_compromise_message_exposure": 1.0,
+      "mean_epochs": 28.333333333333332,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 14.0,
+      "mean_leaves": 13.333333333333334,
+      "mean_members_at_compromise_snapshot": 255.33333333333334,
+      "mean_members_final": 256.6666666666667,
+      "mean_members_initial": 256.0,
+      "mean_membership_changes": 27.333333333333332,
+      "mean_message_bytes": 1521181.3333333333,
+      "mean_message_ciphertexts": 8529.333333333334,
+      "mean_messages_encrypted": 132.66666666666666,
+      "mean_plaintext_bytes": 19942.666666666668,
+      "mean_rekey_bytes": 244928.0,
+      "mean_rekey_messages": 2296.0,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 221216.0,
+      "mean_setup_messages": 2048.0,
+      "policy": "honeycomb",
+      "runs": 3,
+      "scenario": "large_group"
+    },
+    {
+      "mean_churn_rekey_bytes": 286346.6666666667,
+      "mean_churn_rekey_messages": 3579.3333333333335,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 1.0,
+      "mean_epochs": 28.333333333333332,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 14.0,
+      "mean_leaves": 13.333333333333334,
+      "mean_members_at_compromise_snapshot": 255.33333333333334,
+      "mean_members_final": 256.6666666666667,
+      "mean_members_initial": 256.0,
+      "mean_membership_changes": 27.333333333333332,
+      "mean_message_bytes": 6014859.0,
+      "mean_message_ciphertexts": 33735.333333333336,
+      "mean_messages_encrypted": 132.66666666666666,
+      "mean_plaintext_bytes": 19942.666666666668,
+      "mean_rekey_bytes": 2897546.6666666665,
+      "mean_rekey_messages": 36219.333333333336,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 2611200.0,
+      "mean_setup_messages": 32640.0,
+      "policy": "pairwise",
+      "runs": 3,
+      "scenario": "large_group"
+    },
+    {
+      "mean_churn_rekey_bytes": 69579413.33333333,
+      "mean_churn_rekey_messages": 869742.6666666666,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 1.0,
+      "mean_epochs": 28.333333333333332,
+      "mean_joiner_past_access": 0.3636363333333333,
+      "mean_joins": 14.0,
+      "mean_leaves": 13.333333333333334,
+      "mean_members_at_compromise_snapshot": 255.33333333333334,
+      "mean_members_final": 256.6666666666667,
+      "mean_members_initial": 256.0,
+      "mean_membership_changes": 27.333333333333332,
+      "mean_message_bytes": 23657.333333333332,
+      "mean_message_ciphertexts": 132.66666666666666,
+      "mean_messages_encrypted": 132.66666666666666,
+      "mean_plaintext_bytes": 19942.666666666668,
+      "mean_rekey_bytes": 74801813.33333333,
+      "mean_rekey_messages": 935022.6666666666,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 5222400.0,
+      "mean_setup_messages": 65280.0,
+      "policy": "sender_key",
+      "runs": 3,
+      "scenario": "large_group"
+    },
+    {
+      "mean_churn_rekey_bytes": 179029.33333333334,
+      "mean_churn_rekey_messages": 1891.3333333333333,
+      "mean_compromise_blast_radius": 0.13822433333333334,
+      "mean_compromise_blast_radius_worst": 0.2728093333333333,
+      "mean_compromise_member_blast_radius": 0.10336433333333334,
+      "mean_compromise_message_exposure": 0.3230693333333334,
+      "mean_epochs": 287.3333333333333,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 141.66666666666666,
+      "mean_leaves": 144.66666666666666,
+      "mean_members_at_compromise_snapshot": 49.333333333333336,
+      "mean_members_final": 45.0,
+      "mean_members_initial": 48.0,
+      "mean_membership_changes": 286.3333333333333,
+      "mean_message_bytes": 273415.3333333333,
+      "mean_message_ciphertexts": 1557.6666666666667,
+      "mean_messages_encrypted": 113.66666666666667,
+      "mean_plaintext_bytes": 16870.666666666668,
+      "mean_rekey_bytes": 207989.33333333334,
+      "mean_rekey_messages": 2163.3333333333335,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 28960.0,
+      "mean_setup_messages": 272.0,
+      "policy": "honeycomb",
+      "runs": 3,
+      "scenario": "high_churn"
+    },
+    {
+      "mean_churn_rekey_bytes": 544133.3333333334,
+      "mean_churn_rekey_messages": 6801.666666666667,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 0.3230693333333334,
+      "mean_epochs": 287.3333333333333,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 141.66666666666666,
+      "mean_leaves": 144.66666666666666,
+      "mean_members_at_compromise_snapshot": 49.333333333333336,
+      "mean_members_final": 45.0,
+      "mean_members_initial": 48.0,
+      "mean_membership_changes": 286.3333333333333,
+      "mean_message_bytes": 901007.6666666666,
+      "mean_message_ciphertexts": 5154.666666666667,
+      "mean_messages_encrypted": 113.66666666666667,
+      "mean_plaintext_bytes": 16870.666666666668,
+      "mean_rekey_bytes": 634373.3333333334,
+      "mean_rekey_messages": 7929.666666666667,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 90240.0,
+      "mean_setup_messages": 1128.0,
+      "policy": "pairwise",
+      "runs": 3,
+      "scenario": "high_churn"
+    },
+    {
+      "mean_churn_rekey_bytes": 28078933.333333332,
+      "mean_churn_rekey_messages": 350986.6666666667,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 0.3280443333333333,
+      "mean_epochs": 287.3333333333333,
+      "mean_joiner_past_access": 0.3333333333333333,
+      "mean_joins": 141.66666666666666,
+      "mean_leaves": 144.66666666666666,
+      "mean_members_at_compromise_snapshot": 49.333333333333336,
+      "mean_members_final": 45.0,
+      "mean_members_initial": 48.0,
+      "mean_membership_changes": 286.3333333333333,
+      "mean_message_bytes": 20053.333333333332,
+      "mean_message_ciphertexts": 113.66666666666667,
+      "mean_messages_encrypted": 113.66666666666667,
+      "mean_plaintext_bytes": 16870.666666666668,
+      "mean_rekey_bytes": 28259413.333333332,
+      "mean_rekey_messages": 353242.6666666667,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 180480.0,
+      "mean_setup_messages": 2256.0,
+      "policy": "sender_key",
+      "runs": 3,
+      "scenario": "high_churn"
+    },
+    {
+      "mean_churn_rekey_bytes": 23056.0,
+      "mean_churn_rekey_messages": 246.33333333333334,
+      "mean_compromise_blast_radius": 0.11686166666666668,
+      "mean_compromise_blast_radius_worst": 0.246495,
+      "mean_compromise_member_blast_radius": 0.14832399999999998,
+      "mean_compromise_message_exposure": 1.0,
+      "mean_epochs": 36.666666666666664,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 16.0,
+      "mean_leaves": 19.666666666666668,
+      "mean_members_at_compromise_snapshot": 62.333333333333336,
+      "mean_members_final": 60.333333333333336,
+      "mean_members_initial": 64.0,
+      "mean_membership_changes": 35.666666666666664,
+      "mean_message_bytes": 313436.6666666667,
+      "mean_message_ciphertexts": 1763.0,
+      "mean_messages_encrypted": 104.33333333333333,
+      "mean_plaintext_bytes": 15615.333333333334,
+      "mean_rekey_bytes": 64048.0,
+      "mean_rekey_messages": 630.3333333333334,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 40992.0,
+      "mean_setup_messages": 384.0,
+      "policy": "honeycomb",
+      "runs": 3,
+      "scenario": "compromise"
+    },
+    {
+      "mean_churn_rekey_bytes": 81013.33333333333,
+      "mean_churn_rekey_messages": 1012.6666666666666,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 1.0,
+      "mean_epochs": 36.666666666666664,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 16.0,
+      "mean_leaves": 19.666666666666668,
+      "mean_members_at_compromise_snapshot": 62.333333333333336,
+      "mean_members_final": 60.333333333333336,
+      "mean_members_initial": 64.0,
+      "mean_membership_changes": 35.666666666666664,
+      "mean_message_bytes": 1142751.0,
+      "mean_message_ciphertexts": 6444.333333333333,
+      "mean_messages_encrypted": 104.33333333333333,
+      "mean_plaintext_bytes": 15615.333333333334,
+      "mean_rekey_bytes": 242293.33333333334,
+      "mean_rekey_messages": 3028.6666666666665,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 161280.0,
+      "mean_setup_messages": 2016.0,
+      "policy": "pairwise",
+      "runs": 3,
+      "scenario": "compromise"
+    },
+    {
+      "mean_churn_rekey_bytes": 6179840.0,
+      "mean_churn_rekey_messages": 77248.0,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 1.0,
+      "mean_epochs": 36.666666666666664,
+      "mean_joiner_past_access": 0.6666666666666666,
+      "mean_joins": 16.0,
+      "mean_leaves": 19.666666666666668,
+      "mean_members_at_compromise_snapshot": 62.333333333333336,
+      "mean_members_final": 60.333333333333336,
+      "mean_members_initial": 64.0,
+      "mean_membership_changes": 35.666666666666664,
+      "mean_message_bytes": 18536.666666666668,
+      "mean_message_ciphertexts": 104.33333333333333,
+      "mean_messages_encrypted": 104.33333333333333,
+      "mean_plaintext_bytes": 15615.333333333334,
+      "mean_rekey_bytes": 6502400.0,
+      "mean_rekey_messages": 81280.0,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 322560.0,
+      "mean_setup_messages": 4032.0,
+      "policy": "sender_key",
+      "runs": 3,
+      "scenario": "compromise"
+    },
+    {
+      "mean_churn_rekey_bytes": 37376.0,
+      "mean_churn_rekey_messages": 390.0,
+      "mean_compromise_blast_radius": 0.258899,
+      "mean_compromise_blast_radius_worst": 0.3637506666666666,
+      "mean_compromise_member_blast_radius": 0.324535,
+      "mean_compromise_message_exposure": 0.9037036666666666,
+      "mean_epochs": 73.66666666666667,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 39.666666666666664,
+      "mean_leaves": 33.0,
+      "mean_members_at_compromise_snapshot": 25.333333333333332,
+      "mean_members_final": 22.666666666666668,
+      "mean_members_initial": 16.0,
+      "mean_membership_changes": 72.66666666666667,
+      "mean_message_bytes": 46891.666666666664,
+      "mean_message_ciphertexts": 271.3333333333333,
+      "mean_messages_encrypted": 47.333333333333336,
+      "mean_plaintext_bytes": 6930.333333333333,
+      "mean_rekey_bytes": 44064.0,
+      "mean_rekey_messages": 454.0,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 6688.0,
+      "mean_setup_messages": 64.0,
+      "policy": "honeycomb",
+      "runs": 3,
+      "scenario": "join_leave"
+    },
+    {
+      "mean_churn_rekey_bytes": 68560.0,
+      "mean_churn_rekey_messages": 857.0,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 0.9037036666666666,
+      "mean_epochs": 73.66666666666667,
+      "mean_joiner_past_access": 0.0,
+      "mean_joins": 39.666666666666664,
+      "mean_leaves": 33.0,
+      "mean_members_at_compromise_snapshot": 25.333333333333332,
+      "mean_members_final": 22.666666666666668,
+      "mean_members_initial": 16.0,
+      "mean_membership_changes": 72.66666666666667,
+      "mean_message_bytes": 163781.66666666666,
+      "mean_message_ciphertexts": 956.6666666666666,
+      "mean_messages_encrypted": 47.333333333333336,
+      "mean_plaintext_bytes": 6930.333333333333,
+      "mean_rekey_bytes": 78160.0,
+      "mean_rekey_messages": 977.0,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 9600.0,
+      "mean_setup_messages": 120.0,
+      "policy": "pairwise",
+      "runs": 3,
+      "scenario": "join_leave"
+    },
+    {
+      "mean_churn_rekey_bytes": 1316266.6666666667,
+      "mean_churn_rekey_messages": 16453.333333333332,
+      "mean_compromise_blast_radius": 1.0,
+      "mean_compromise_blast_radius_worst": 1.0,
+      "mean_compromise_member_blast_radius": 1.0,
+      "mean_compromise_message_exposure": 0.9395063333333334,
+      "mean_epochs": 73.66666666666667,
+      "mean_joiner_past_access": 0.3333333333333333,
+      "mean_joins": 39.666666666666664,
+      "mean_leaves": 33.0,
+      "mean_members_at_compromise_snapshot": 25.333333333333332,
+      "mean_members_final": 22.666666666666668,
+      "mean_members_initial": 16.0,
+      "mean_membership_changes": 72.66666666666667,
+      "mean_message_bytes": 8255.666666666666,
+      "mean_message_ciphertexts": 47.333333333333336,
+      "mean_messages_encrypted": 47.333333333333336,
+      "mean_plaintext_bytes": 6930.333333333333,
+      "mean_rekey_bytes": 1335466.6666666667,
+      "mean_rekey_messages": 16693.333333333332,
+      "mean_removed_future_access": 0.0,
+      "mean_seed": 2.0,
+      "mean_setup_bytes": 19200.0,
+      "mean_setup_messages": 240.0,
+      "policy": "sender_key",
+      "runs": 3,
+      "scenario": "join_leave"
+    }
+  ],
+  "tool": "honeycomb bench"
+}
