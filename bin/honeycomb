@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""Honeycomb Protocol CLI: demo | bench | sim.
+
+RESEARCH TOY -- MLS-inspired simulation. Not MLS, not production
+cryptography; do not use for real messages.
+
+This CLI drives the simulation core from slice A (the ``honeycomb``
+package). If that core cannot be imported, every subcommand REFUSES to
+run (exit 2) rather than fabricating output; see SPEC.md section 8.1.
+``--help`` works without the core.
+
+Exit codes: 0 success, 2 core absent (refusal), 1 usage/runtime error.
+Python standard library only.
+"""
+
+import argparse
+import importlib
+import importlib.util
+import json
+import os
+import sys
+
+POLICIES = ("honeycomb", "pairwise", "sender_key")
+SCENARIOS = (
+    "small_group",
+    "large_group",
+    "high_churn",
+    "compromise",
+    "join_leave",
+)
+
+_REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+_KNOWN_FIELDS = (
+    ("rekey_messages", "rekey messages"),
+    ("rekey_bytes", "rekey bytes"),
+    ("messages_encrypted", "messages encrypted (modelled)"),
+    ("compromise_blast_radius", "compromise blast radius"),
+    ("joiner_past_access", "joiner past access"),
+    ("removed_future_access", "removed-member future access"),
+    ("epochs", "epochs"),
+    ("members_final", "members at end"),
+)
+
+
+class CoreAbsent(Exception):
+    """The honeycomb simulation core cannot be imported."""
+
+
+class CoreBroken(Exception):
+    """The core imported but does not provide the contracted API."""
+
+
+def load_core():
+    """Return the core's ``run_simulation`` callable (see bench/bench.py)."""
+    if _REPO_ROOT not in sys.path:
+        sys.path.insert(0, _REPO_ROOT)
+    try:
+        package = importlib.import_module("honeycomb")
+    except ImportError as exc:
+        raise CoreAbsent(str(exc)) from exc
+    run_simulation = getattr(package, "run_simulation", None)
+    if callable(run_simulation):
+        return run_simulation
+    for name in ("core", "simulation", "sim", "engine"):
+        try:
+            module = importlib.import_module("honeycomb." + name)
+        except ImportError:
+            continue
+        run_simulation = getattr(module, "run_simulation", None)
+        if callable(run_simulation):
+            return run_simulation
+    raise CoreBroken(
+        "honeycomb package found but no run_simulation(policy, scenario, "
+        "seed=...) in honeycomb or honeycomb.{core,simulation,sim,engine}")
+
+
+def _refuse(exc):
+    print("error: honeycomb core not available (%s); refusing to "
+          "fabricate output. Merge slice A (the honeycomb/ package) "
+          "first." % exc, file=sys.stderr)
+    return 2
+
+
+def _run_one(policy, scenario, seed):
+    """Run one simulation; return (metrics, exit_code)."""
+    try:
+        run_simulation = load_core()
+    except CoreAbsent as exc:
+        return None, _refuse(exc)
+    except CoreBroken as exc:
+        print("error: %s" % exc, file=sys.stderr)
+        return None, 1
+    try:
+        metrics = run_simulation(policy, scenario, seed=seed)
+    except Exception as exc:  # core raised
+        print("error: simulation core failed: %s" % exc, file=sys.stderr)
+        return None, 1
+    if not isinstance(metrics, dict):
+        print("error: run_simulation returned %s, expected dict"
+              % type(metrics).__name__, file=sys.stderr)
+        return None, 1
+    return metrics, 0
+
+
+def cmd_demo(args):
+    metrics, code = _run_one(args.policy, args.scenario, args.seed)
+    if code != 0:
+        return code
+    print("Honeycomb Protocol -- RESEARCH TOY")
+    print("MLS-inspired simulation. Not MLS, not production cryptography.")
+    print()
+    print("policy=%s scenario=%s seed=%s"
+          % (args.policy, args.scenario, args.seed))
+    shown = set()
+    for field, label in _KNOWN_FIELDS:
+        if field in metrics:
+            print("  %-32s %s" % (label + ":", metrics[field]))
+            shown.add(field)
+    for field in sorted(metrics):
+        if field not in shown:
+            print("  %-32s %s" % (field + ":", metrics[field]))
+    print()
+    print("Modelled costs and exposure only; see SPEC.md, "
+          "THREAT_MODEL.md, WHY_NOT_YET.md.")
+    return 0
+
+
+def cmd_sim(args):
+    metrics, code = _run_one(args.policy, args.scenario, args.seed)
+    if code != 0:
+        return code
+    payload = {
+        "policy": args.policy,
+        "scenario": args.scenario,
+        "seed": args.seed,
+        "metrics": metrics,
+    }
+    try:
+        print(json.dumps(payload, indent=2, sort_keys=True))
+    except (TypeError, ValueError) as exc:
+        print("error: core metrics are not JSON-serialisable: %s" % exc,
+              file=sys.stderr)
+        return 1
+    return 0
+
+
+def cmd_bench(args):
+    bench_path = os.path.join(_REPO_ROOT, "bench", "bench.py")
+    if not os.path.isfile(bench_path):
+        print("error: bench/bench.py not found next to this CLI",
+              file=sys.stderr)
+        return 1
+    spec = importlib.util.spec_from_file_location("honeycomb_bench",
+                                                  bench_path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    bench_argv = []
+    if args.policies is not None:
+        bench_argv += ["--policies", args.policies]
+    if args.scenarios is not None:
+        bench_argv += ["--scenarios", args.scenarios]
+    if args.seeds is not None:
+        bench_argv += ["--seeds", args.seeds]
+    if args.output is not None:
+        bench_argv += ["--output", args.output]
+    return module.main(bench_argv)
+
+
+class _Parser(argparse.ArgumentParser):
+    """Argparse, but usage errors exit 1 (2 is reserved for refusal)."""
+
+    def error(self, message):
+        self.print_usage(sys.stderr)
+        self.exit(1, "%s: error: %s\n" % (self.prog, message))
+
+
+def build_parser():
+    parser = _Parser(
+        prog="honeycomb",
+        description="Honeycomb Protocol (RESEARCH TOY): demo, bench, or "
+                    "run one simulation. Refuses (exit 2) if the "
+                    "honeycomb core is absent.")
+    sub = parser.add_subparsers(dest="command", metavar="COMMAND")
+
+    demo = sub.add_parser("demo", help="one small legible simulation")
+    demo.add_argument("--policy", choices=POLICIES, default="honeycomb")
+    demo.add_argument("--scenario", choices=SCENARIOS,
+                      default="small_group")
+    demo.add_argument("--seed", type=int, default=1)
+    demo.set_defaults(func=cmd_demo)
+
+    sim = sub.add_parser("sim", help="one simulation, metrics as JSON")
+    sim.add_argument("--policy", choices=POLICIES, default="honeycomb")
+    sim.add_argument("--scenario", choices=SCENARIOS,
+                     default="small_group")
+    sim.add_argument("--seed", type=int, default=1)
+    sim.set_defaults(func=cmd_sim)
+
+    bench = sub.add_parser(
+        "bench", help="policies x scenarios x seeds -> bench/results.json")
+    bench.add_argument("--policies", default=None,
+                       help="comma-separated policies")
+    bench.add_argument("--scenarios", default=None,
+                       help="comma-separated scenarios")
+    bench.add_argument("--seeds", default=None,
+                       help="comma-separated integer seeds")
+    bench.add_argument("--output", default=None,
+                       help="results path (default: bench/results.json)")
+    bench.set_defaults(func=cmd_bench)
+    return parser
+
+
+def main(argv=None):
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    if not hasattr(args, "func"):
+        parser.print_usage(sys.stderr)
+        print("honeycomb: error: a subcommand is required "
+              "(demo, bench, or sim)", file=sys.stderr)
+        return 1
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
